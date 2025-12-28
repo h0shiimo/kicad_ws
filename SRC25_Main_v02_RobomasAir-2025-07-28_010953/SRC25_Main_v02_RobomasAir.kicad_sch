@@ -1,0 +1,392 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "22aee039-4de0-450b-b1f7-82e5d4516e8b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 176.53 88.9)
+		(size 67.31 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0c075c0f-478b-4a96-bf58-37bb2a0792a2")
+		(property "Sheetname" "Power"
+			(at 176.53 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 176.53 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 87.63)
+		(size 64.77 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "493e0c00-b9b2-4acd-ad9a-cf607b0f7d01")
+		(property "Sheetname" "Air"
+			(at 26.67 86.9184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Air.kicad_sch"
+			(at 26.67 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 99.06 88.9)
+		(size 71.12 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4a417431-f3a0-4d2b-b975-f777a3446add")
+		(property "Sheetname" "Servo"
+			(at 99.06 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Servo.kicad_sch"
+			(at 99.06 131.3946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 147.32)
+		(size 69.85 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "65ef88b8-1102-42dd-a039-f68bba487d01")
+		(property "Sheetname" "SW_LED"
+			(at 100.33 146.6084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SW_LED.kicad_sch"
+			(at 100.33 184.7346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 24.13)
+		(size 68.58 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6cbc0928-64cd-4d24-9308-fd165c8171c9")
+		(property "Sheetname" "Robomas_CAN"
+			(at 100.33 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Robomas_CAN.kicad_sch"
+			(at 100.33 70.4346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 147.32)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "71df0761-5ccf-44a5-8e79-1509bd1def68")
+		(property "Sheetname" "STMG474RET6__nucleo"
+			(at 27.94 146.6084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STMG474RET6.kicad_sch"
+			(at 27.94 186.0046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 179.07 24.13)
+		(size 63.5 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "afab65c3-2e74-4430-8997-7558425a241a")
+		(property "Sheetname" "Encoder"
+			(at 179.07 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Encoder.kicad_sch"
+			(at 179.07 69.1646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 147.32)
+		(size 68.58 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b0b67080-4882-40ed-aa7f-4e569282d846")
+		(property "Sheetname" "Debug"
+			(at 177.8 146.6084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Debug.kicad_sch"
+			(at 177.8 177.1146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 24.13)
+		(size 66.04 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fdf1b7a0-521a-4439-b425-558495088542")
+		(property "Sheetname" "Bord_CAN"
+			(at 25.4 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Bord_CAN.kicad_sch"
+			(at 25.4 70.4346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRC25_Main_v02_RobomasAir"
+				(path "/22aee039-4de0-450b-b1f7-82e5d4516e8b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
